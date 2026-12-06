@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.cabalinadan.comsca",
+    "sha256_cert_fingerprints": ["C9:C3:36:C3:A7:DF:A1:E7:21:68:A8:6C:50:F4:0B:83:44:E7:32:6D:FB:B4:5C:90:63:55:B8:9C:81:B7:C7:2B"]
+  }
+}]
